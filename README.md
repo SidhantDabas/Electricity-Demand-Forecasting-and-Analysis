@@ -94,5 +94,4 @@ Created a professional **Power BI Dashboard** with two main pages:
 
 ## 📊 Dashboard Demo
 
-```markdown
 ![Power BI Walkthrough](./PowerBI/dashboard_demo.gif)
